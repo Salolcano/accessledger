@@ -1,0 +1,39 @@
+[
+  {
+    "id": "statement",
+    "title": "Accessibility statement baseline",
+    "description": "What a site's public accessibility statement should say.",
+    "requirements": [
+      "Publishes a dedicated accessibility statement page that can be reached from the site footer or help pages",
+      "Names the accessibility standard and level the site aims to meet, such as WCAG 2.2 Level AA",
+      "Lists known accessibility limitations or content that does not yet meet that standard",
+      "Provides a contact method for accessibility feedback, such as an email address or form",
+      "States how quickly accessibility feedback is answered or what the process is",
+      "States the date the accessibility statement was last reviewed"
+    ]
+  },
+  {
+    "id": "media",
+    "title": "Accessible content policy",
+    "description": "How a site commits to accessible images, media and documents.",
+    "requirements": [
+      "Publishes a policy for text alternatives on images",
+      "Publishes a policy for captions or transcripts on audio and video content",
+      "Publishes a policy for making PDFs and downloadable documents accessible",
+      "States how alternative formats can be requested, such as large print or plain text",
+      "States how third-party and user-generated content is handled for accessibility"
+    ]
+  },
+  {
+    "id": "conformance",
+    "title": "Accessibility conformance report",
+    "description": "What a published conformance report (such as a VPAT or ACR) should contain.",
+    "requirements": [
+      "Publishes an accessibility conformance report for the product",
+      "Names the product and version that was evaluated",
+      "States the date of the evaluation and the standard and level it was measured against",
+      "Lists criteria that are not fully met, with a remediation plan or timeline",
+      "Names who carried out the evaluation, such as an internal team or a named auditor"
+    ]
+  }
+]
